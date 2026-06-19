@@ -12,11 +12,7 @@ Prosta konsolowa gra w C#.
 - zapis wyniku i czasu gry
 
 ## Jak uruchomić
-1. Otwórz projekt w Visual Studio albo VS Code.
-2. Uruchom aplikację konsolową.
-3. Gra zapisuje wyniki do plików:
-   - `settings.txt`
-   - `halloffame.txt`
+1. Otwórz projekt w Visual Studio albo VS Code (W Visual Studio Code otworzyć można przez terminal wpisując dotnet run).
 
 ## Sterowanie
 - wpisuj cyfry z menu
