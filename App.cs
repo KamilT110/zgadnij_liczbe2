@@ -166,7 +166,6 @@ else if ((hasScores && choice == "4") || (!hasScores && choice == "3"))
     private void ShowTitle()
     {
         Console.WriteLine("=== Zgadnij liczbę 2 ===");
-        
           
         Console.WriteLine();
     }
